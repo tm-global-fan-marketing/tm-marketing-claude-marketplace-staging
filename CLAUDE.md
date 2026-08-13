@@ -1,10 +1,20 @@
-# tm-marketing-core Plugin
+# tm-marketing-core Plugin (Staging)
 
-This plugin provides marketing skills and the LN Confluence connector for Ticketmaster's central marketing org (B2C and B2B teams).
+This is the **staging** version of the plugin. Skills listed here are drafts under active testing — do not treat them as approved for org-wide use.
+
+Install the production plugin (`tm-marketing-core`) for approved, published skills only.
 
 ## Skills
 
-No published skills yet. All skills are currently in draft — install the staging plugin (`tm-marketing-core-staging`) to access them.
+| Skill | When to use |
+|---|---|
+| `backstage-writer-staging` | Write, rewrite, or review marketing copy in the TM/LN brand voice (B2C or B2B) |
+| `brief-writer-staging` | Draft a Campaign and Creative Brief for Fan Product Marketing / Brand and Content (B2C only) |
+| `content-creator-staging` | Build a coordinated SET of B2B marketing assets for a campaign, product, or theme |
+| `social-pulse-staging` | Check social performance against market history or peer markets; surface testable content ideas |
+| `marketing-wizard-staging` | Default entry point — classifies any marketing request and routes to the right skill |
+
+All skills are Draft. Confirm current status via the live Confluence page for each skill before treating any as deployed.
 
 ## LN Confluence Connector
 
