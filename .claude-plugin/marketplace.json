@@ -17,7 +17,7 @@
       },
       "source": {
         "source": "github",
-        "repo": "tm-global-fan-marketing/tm-marketing-claude-marketplace",
+        "repo": "tm-global-fan-marketing/tm-marketing-claude-marketplace-staging",
         "ref": "main"
       },
       "category": "marketing",
