@@ -1,23 +1,6 @@
 ---
 name: marketing-wizard-staging
-description: >
- Use this as the default entry point for any Ticketmaster/Live Nation marketing
- request that doesn't already name a specific skill's own slash command —
- general asks like "help me with this campaign," "I need copy for X," "can you
- check if this sounds on-brand," "draft a creative brief for...," "how's our
- social doing," "I need a set of assets for a campaign," or explicit requests
- to be pointed toward the right tool ("what should I use for this?"). Also use
- for requests that name a team, audience, or deliverable but not a tool. This
- skill classifies the request (requesting team, B2C vs B2B audience, request
- type, market) and routes to Backstage Writer, Brief Writer, Content Creator,
- or Social Pulse — or flags a coverage gap if nothing fits (e.g. Insights
- Generator, which has no content yet, or a B2B creative brief, which no
- current skill covers). Do NOT use for: requests that already explicitly
- invoke a specific skill's own slash command (hand off directly instead);
- requests clearly outside the marketing plugin's domain (legal drafting, HR,
- unrelated engineering work); or as a re-classification trigger on every
- follow-up turn within an already-classified conversation — only re-route if
- the topic changes materially.
+description: Default entry point for any Ticketmaster/Live Nation marketing request that doesn't explicitly name a specific skill — general asks like "help me with this campaign," "I need copy for X," "check if this sounds on-brand," "draft a creative brief for...," "how's our social doing," "I need a set of assets for a campaign," or "what should I use for this?" Classifies the request (team, B2C vs B2B, request type, market) and routes to Backstage Writer, Brief Writer, Content Creator, or Social Pulse — or flags a gap (e.g. Insights Generator has no content yet; B2B creative brief not covered). Do NOT use for requests already invoking a specific skill's slash command; requests outside the marketing domain (legal, HR, engineering); or re-classification on follow-up turns in an already-classified conversation.
 ---
 
 # Marketing Wizard (Staging)
