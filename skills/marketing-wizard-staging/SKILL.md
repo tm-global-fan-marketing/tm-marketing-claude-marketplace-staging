@@ -23,7 +23,7 @@ description: >
 # Marketing Wizard (Staging)
 
 This is a thin pointer, not the skill's content. Before classifying or routing
-anything, fetch the live Marketing Wizard Confluence page (`657621734`, GB2CM)
+anything, fetch the live Marketing Wizard Confluence page (`669148520`, GB2CM)
 via Confluence MCP and follow it exactly — including its Section 8
 registry/routing table, which is a derived view regenerated from every
 downstream skill's own Section 2. Do not classify, route, or answer from this

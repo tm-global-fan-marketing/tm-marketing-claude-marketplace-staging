@@ -5,7 +5,7 @@ description: Draft a Campaign and Creative Brief for Ticketmaster Fan Product Ma
 
 # Brief Writer (Staging)
 
-Before drafting anything, fetch the live Brief Writer page (`659919601`, GB2CM) via Confluence MCP and follow it exactly. It contains the required intake fields, the source-of-truth pages to pull from, the creative-insight standard, sourcing rules, hard limits, exact output format, and the required review prompt — do not reconstruct any of this from memory, and do not treat this file's own description above as a substitute for reading the page's Section 2 in full.
+Before drafting anything, fetch the live Brief Writer page (`669148517`, GB2CM) via Confluence MCP and follow it exactly. It contains the required intake fields, the source-of-truth pages to pull from, the creative-insight standard, sourcing rules, hard limits, exact output format, and the required review prompt — do not reconstruct any of this from memory, and do not treat this file's own description above as a substitute for reading the page's Section 2 in full.
 
 If Confluence can't be reached, or a page the Brief Writer page tells you to fetch can't be retrieved, stop, name the page, and ask whether to proceed flagged or wait. Never fall back to training data for brand, legal, or compliance content.
 

@@ -7,7 +7,7 @@ description: Use this skill when a marketer needs a coordinated SET of B2B marke
 
 This is a thin pointer, not the skill's content. Fetch the live Confluence page below and follow it in full — do not answer from this description or from memory of a prior fetch.
 
-**Confluence page (fetch live before every use):** https://confluence.livenation.com/spaces/GB2CM/pages/657621183
+**Confluence page (fetch live before every use):** https://confluence.livenation.com/spaces/GB2CM/pages/669148518
 
 **If the Confluence page cannot be reached:** stop, tell the user the page could not be reached, and ask whether to proceed with a flagged best-effort output or wait until it's accessible. Never fall back to training data for brand, legal, or compliance content.
 

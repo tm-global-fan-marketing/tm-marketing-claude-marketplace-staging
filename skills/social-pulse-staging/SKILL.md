@@ -15,8 +15,8 @@ description: >
  performance (no conversion track exists yet — do not substitute engagement metrics).
 ---
 
-Fetch the Social Pulse Confluence page (663751231) live and follow it in full:
-https://confluence.livenation.com/spaces/GB2CM/pages/663751231
+Fetch the Social Pulse Confluence page (669148521) live and follow it in full:
+https://confluence.livenation.com/spaces/GB2CM/pages/669148521
 
 Do not answer from this description, or from memory of the page's prior content —
 the page is under active revision. This wrapper is a pointer, not a summary.

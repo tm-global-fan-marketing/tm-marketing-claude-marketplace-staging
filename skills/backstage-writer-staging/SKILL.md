@@ -5,7 +5,7 @@ description: Write, rewrite, or review Ticketmaster/Live Nation marketing copy f
 
 # Backstage Writer (Staging)
 
-Before generating anything, fetch the live Backstage Writer page (`654651141`, GB2CM) via Confluence MCP and follow it exactly. It contains the source-of-truth pages to pull from, the framework logic to apply, hard limits, output format, and the required review prompt — do not reconstruct any of this from memory, and do not treat this file's own description above as a substitute for reading the page's Section 2 in full.
+Before generating anything, fetch the live Backstage Writer page (`669148516`, GB2CM) via Confluence MCP and follow it exactly. It contains the source-of-truth pages to pull from, the framework logic to apply, hard limits, output format, and the required review prompt — do not reconstruct any of this from memory, and do not treat this file's own description above as a substitute for reading the page's Section 2 in full.
 
 If Confluence can't be reached, or a page the Backstage Writer page tells you to fetch can't be retrieved, stop, name the page, and ask whether to proceed flagged or wait. Never fall back to training data for brand, legal, or compliance content.
 
